@@ -1,0 +1,1 @@
+- [Anthropic API key](anthropic-key.md) — Project uses the user's own Anthropic API key instead of Replit AI integrations.

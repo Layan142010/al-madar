@@ -1,0 +1,113 @@
+{
+  "user": {
+    "name": "سارة أحمد",
+    "phone": "050 123 4567",
+    "points": 850
+  },
+  "banks": [
+    {
+      "id": "snb",
+      "name": "البنك الأهلي السعودي",
+      "type": "حساب جاري",
+      "balance": 5800,
+      "logoText": "SNB",
+      "color": "bg-emerald-700"
+    },
+    {
+      "id": "rajhi",
+      "name": "مصرف الراجحي",
+      "type": "حساب ادخار",
+      "balance": 12500,
+      "logoText": "AR",
+      "color": "bg-blue-800"
+    },
+    {
+      "id": "stcpay",
+      "name": "stc pay",
+      "type": "محفظة رقمية",
+      "balance": 320,
+      "logoText": "stc",
+      "color": "bg-purple-600"
+    },
+    {
+      "id": "alinma",
+      "name": "بنك الإنماء",
+      "type": "حساب جاري",
+      "balance": 4200,
+      "logoText": "IN",
+      "color": "bg-teal-600"
+    }
+  ],
+  "history": [
+    { "month": "يناير", "balance": 15000 },
+    { "month": "فبراير", "balance": 16200 },
+    { "month": "مارس", "balance": 14800 },
+    { "month": "أبريل", "balance": 17500 },
+    { "month": "مايو", "balance": 18100 },
+    { "month": "يونيو", "balance": 18620 }
+  ],
+  "weather": {
+    "status": "عجز متوقع",
+    "deficit": 1500,
+    "daysToSalary": 7,
+    "recommendation": "اسحب من حساب الادخار لتغطية العجز"
+  },
+  "goal": {
+    "title": "هدف الطوارئ",
+    "type": "emergency",
+    "targetAmount": 21000,
+    "currentAmount": 13000,
+    "icon": "shield"
+  },
+  "achievement": {
+    "title": "إنجاز الأسبوع",
+    "description": "وفرت 300 ريال من ميزانية القهوة!"
+  },
+  "subscriptions": [
+    { "id": 1, "name": "خدمة البث الموسيقي", "cost": 49, "frequency": "شهري" },
+    { "id": 2, "name": "تطبيق التوصيل", "cost": 39, "frequency": "شهري" },
+    { "id": 3, "name": "اشتراك نادي", "cost": 450, "frequency": "شهري" }
+  ],
+  "rewards": [
+    {
+      "id": "free-subscription",
+      "name": "اشتراك مجاني لمدة شهر",
+      "costPoints": 500,
+      "description": "إلغاء رسوم اشتراك نادي أو تطبيق لمدة شهر",
+      "icon": "gift"
+    },
+    {
+      "id": "charity-donation",
+      "name": "تبرع باسمك",
+      "costPoints": 300,
+      "description": "تبرع رمزي باسمك لصالح جمعية خيرية",
+      "icon": "heart"
+    },
+    {
+      "id": "savings-boost",
+      "name": "دفعة إضافية للهدف",
+      "costPoints": 1000,
+      "description": "إضافة 100 ريال لأقرب هدف مالي لديك",
+      "icon": "trending-up"
+    }
+  ],
+  "transactions": [
+    { "id": "t1", "title": "مطعم الرياض", "category": "مطاعم", "type": "debit", "amount": 85, "date": "2026-07-15", "bankId": "snb" },
+    { "id": "t2", "title": "كارفور", "category": "تسوق", "type": "debit", "amount": 320, "date": "2026-07-14", "bankId": "rajhi" },
+    { "id": "t3", "title": "فاتورة الكهرباء", "category": "فواتير", "type": "debit", "amount": 240, "date": "2026-07-12", "bankId": "snb" },
+    { "id": "t4", "title": "تعبئة رصيد جوال", "category": "فواتير", "type": "debit", "amount": 50, "date": "2026-07-10", "bankId": "stcpay" },
+    { "id": "t5", "title": "راتب يوليو", "category": "دخل", "type": "credit", "amount": 15000, "date": "2026-07-01", "bankId": "snb" },
+    { "id": "t6", "title": "أوبر", "category": "مواصلات", "type": "debit", "amount": 45, "date": "2026-07-09", "bankId": "alinma" },
+    { "id": "t7", "title": "قهوة الصباح", "category": "مطاعم", "type": "debit", "amount": 32, "date": "2026-07-08", "bankId": "stcpay" },
+    { "id": "t8", "title": "تسديد لـ أحمد", "category": "تسليف", "type": "debit", "amount": 200, "date": "2026-07-06", "bankId": "rajhi" }
+  ],
+  "alerts": [
+    { "id": "a1", "type": "warning", "title": "اشتراك مقبل", "description": "موعد دفع اشتراك نادي فتنس تايم غدًا بقيمة 450 رس." },
+    { "id": "a2", "type": "destructive", "title": "عجز متوقع", "description": "رصيدك الحالي قد لا يكفي حتى الراتب. شوف الحل للتفاصيل." },
+    { "id": "a3", "type": "success", "title": "إنجاز الأسبوع", "description": "وفرت 300 رس من ميزانية القهوة هذا الأسبوع." },
+    { "id": "a4", "type": "info", "title": "الراتب قريب", "description": "باقي 7 أيام على الراتب. استعد لخطط الادخار." }
+  ],
+  "zakat": {
+    "rate": 0.025
+  }
+}

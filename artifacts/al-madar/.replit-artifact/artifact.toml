@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "المدار الذكي"
+version = "1.0.0"
+id = "artifacts/al-madar"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18736
+
+[services.development]
+run = "pnpm --filter @workspace/al-madar run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/al-madar", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/al-madar/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18736"
+BASE_PATH = "/"

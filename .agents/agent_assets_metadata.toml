@@ -1,0 +1,146 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "SQl-uHI5AaKxy-0CmJOX5"
+uri = "file://screenshots/home-mobile.jpg"
+type = "image"
+title = "الصفحة الرئيسية - نقاط المكافآت"
+
+[[outputs]]
+id = "R64E9tTDSuByRryNoe09w"
+uri = "file://screenshots/home-logos.jpg"
+type = "image"
+title = "الصفحة الرئيسية - شعارات البنوك"
+
+[[outputs]]
+id = "evhQE-oIA64FVEMGFc0nf"
+uri = "file://screenshots/home-notifications.jpg"
+type = "image"
+title = "الصفحة الرئيسية - زر الإشعارات"
+
+[[outputs]]
+id = "wl7uQC_OqmzZfs06uXem-"
+uri = "file://screenshots/home-violet-theme.jpg"
+type = "image"
+title = "الصفحة الرئيسية - الثيم البنفسجي"
+
+[[outputs]]
+id = "vxad9P0WCRHzLMu967uT-"
+uri = "file://screenshots/almadar-dark-premium.jpg"
+type = "image"
+title = "المدار الذكي - الثيم الجديد"
+
+[[outputs]]
+id = "BMwnZ-CnNyQxw2EgXAwVn"
+uri = "file://screenshots/accounts-transfer.jpg"
+type = "image"
+title = "حساباتي - تفاصيل وتحويل"
+
+[[outputs]]
+id = "6OGjqagF2htXJ19dNuN2L"
+uri = "file://screenshots/accounts-alinma.jpg"
+type = "image"
+title = "حساباتي - بنك الإنماء"
+
+[[outputs]]
+id = "gwlqsA8Ry6TAgePXdeiZV"
+uri = "file://screenshots/connect-alinma.jpg"
+type = "image"
+title = "ربط الحسابات - بنك الإنماء"
+
+[[outputs]]
+id = "8QYqlCnzcjE_qB_5HdVSS"
+uri = "file://screenshots/home-alerts-fixed.jpg"
+type = "image"
+title = "الرئيسية - التنبيهات الذكية"
+
+[[outputs]]
+id = "ryDFWP0H8HNR1gw06ZrAC"
+uri = "file://screenshots/transactions-page-fixed.jpg"
+type = "image"
+title = "سجل العمليات"
+
+[[outputs]]
+id = "uPt-Fe_duLgjnizbdOTxi"
+uri = "file://screenshots/home-no-card.jpg"
+type = "image"
+title = "الرئيسية بدون بطاقة التنبيهات"
+
+[[outputs]]
+id = "CetmSmsc1gSNylPFXEcwW"
+uri = "file://screenshots/home-final.jpg"
+type = "image"
+title = "الرئيسية - توضيح العجز المتوقع"
+
+[[outputs]]
+id = "crBaixG128Ub2jC9LpCyR"
+uri = "file://screenshots/advisor-final.jpg"
+type = "image"
+title = "ليان - ردود مبنية على البيانات"
+
+[[outputs]]
+id = "0hjMR7H_6mAcW2_iUIf_c"
+uri = "file://screenshots/more-final.jpg"
+type = "image"
+title = "المزيد - رابط عن المنصة"
+
+[[outputs]]
+id = "cqZKlQs7CXdjjVSi-eavJ"
+uri = "file://screenshots/about-final.jpg"
+type = "image"
+title = "صفحة عن المدار الذكي"
+
+[[outputs]]
+id = "rGxs5s0Lw8uTWsW_tWFj0"
+uri = "file://screenshots/more-no-license.jpg"
+type = "image"
+title = "المزيد بدون إشارة الترخيص"
+
+[[outputs]]
+id = "GQiB_k7yAKPEBvisgo1BK"
+uri = "file://screenshots/about-no-license.jpg"
+type = "image"
+title = "صفحة عن المنصة بدون إشارة الترخيص"
+
+[[outputs]]
+id = "tJD67-FQEUrEsP7g0_pui"
+uri = "file://screenshots/connect-back-button.jpg"
+type = "image"
+title = "ربط الحسابات - زر الرجوع فعّال"
+
+[[outputs]]
+id = "RrRRnUcY9u5G98oWa5unh"
+uri = "file://screenshots/home-after-fixes.jpg"
+type = "image"
+title = "الرئيسية بعد التعديلات"
+
+[[outputs]]
+id = "dA1rYU2-esOGQK6iqWDMX"
+uri = "file://screenshots/solution-after-fix.jpg"
+type = "image"
+title = "صفحة الحل - التحويل فعّال الآن"
+
+[[outputs]]
+id = "_3mza_IcrdE7C4Dzokm8F"
+uri = "file://screenshots/accounts-after-fix.jpg"
+type = "image"
+title = "الحسابات بعد التعديلات"
+
+[[outputs]]
+id = "2XNw0FFhqAkXQgdiJYk7b"
+uri = "file://screenshots/advisor-suggestions.jpg"
+type = "image"
+title = "ليان - الاقتراحات ثابتة"
+
+[[outputs]]
+id = "xuNSC28xflUSjIznaysI0"
+uri = "file://screenshots/advisor-quick-reply2.jpg"
+type = "image"
+title = "ليان - الاقتراحات تجاوب مباشرة"
+
+[[outputs]]
+id = "gwBDdANTsU2fen0Fe5rVM"
+uri = "file://README.md"
+type = "text"
+title = "README.md للـ GitHub"
